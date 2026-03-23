@@ -40,13 +40,12 @@ Scores 10–12: generates automatically. Scores 4–9: proceeds with caveats. Be
 ### Requirements
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
-- [gstack](https://github.com/garrytan/gstack) installed at `~/.claude/skills/gstack/`
 
 ### Option A: One-liner
 
 ```sh
 git clone https://github.com/louiswang524/repo-to-skill \
-  ~/.claude/skills/gstack/repo-to-skill
+  ~/.claude/skills/repo-to-skill
 ```
 
 ### Option B: Install script
